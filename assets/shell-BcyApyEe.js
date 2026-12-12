@@ -1,4 +1,4 @@
-import{c as b}from"./classic-art-B3yJAYvl.js";import{s as u}from"./index-DgL9jjzv.js";const p={classic:"スコアアタック",story:"ストーリーモード"},h=b.pictures[0];function m(a,i,s,n=h){document.querySelector("#app").setAttribute("data-mode",a),document.querySelector("#app").innerHTML=`
+import{c as b}from"./classic-art-B3yJAYvl.js";import{s as u}from"./index-CQuM9n82.js";const p={classic:"スコアアタック",story:"ストーリーモード"},h=b.pictures[0];function m(a,i,s,n=h){document.querySelector("#app").setAttribute("data-mode",a),document.querySelector("#app").innerHTML=`
   <div class="library-scene" aria-hidden="true">
     <div class="library-window"><i></i><i></i></div><div class="window-light"></div>
     ${[0,1].map(r=>`<div class="distant-shelf side-${r}">${Array.from({length:5},(e,c)=>`<div>${Array.from({length:7},(v,d)=>`<i style="--h:${18+(d*11+c*7)%22}px;--c:${["#aca18b","#a5b29b","#b5a3ba","#c0ad89"][d%4]}"></i>`).join("")}</div>`).join("")}</div>`).join("")}
@@ -39,7 +39,7 @@ import{c as b}from"./classic-art-B3yJAYvl.js";import{s as u}from"./index-DgL9jjz
       </section>
       <section class="next-box">
         <div class="delivery-countdown"><div class="arrival-label"><span>NEXT</span></div>
-          <div class="arrival-gauge" id="arrival-gauge" role="progressbar" aria-label="新しい段が届くまでの残り手数" aria-valuemin="0" aria-valuemax="${i}" aria-valuenow="${i}"><div id="arrival-books" class="arrival-books" aria-hidden="true"></div></div>
+          <div class="arrival-gauge" id="arrival-gauge" role="progressbar" aria-label="新しい段が届くまでの残り秒数" aria-valuemin="0" aria-valuemax="${i}" aria-valuenow="${i}"><div id="arrival-books" class="arrival-books" aria-hidden="true"></div></div>
         </div>
         <button id="add-button" class="add-button" aria-label="今すぐ1段追加"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M4 24h32v3H4z" fill="#c9ac6c"/><rect x="6" y="10" width="6" height="13" rx="1" fill="#b1c6a0"/><rect x="14" y="8" width="6" height="15" rx="1" fill="#c5b4d9"/><rect x="22" y="11" width="6" height="12" rx="1" fill="#e8bc9c"/><path d="M7 13h4m4-2h4m4 3h4" stroke="#fffbee"/><circle cx="32" cy="8" r="7" fill="#fffbee" stroke="#c9ac6c"/><path d="M32 4v8m-4-4h8" stroke="#718767" stroke-width="2" stroke-linecap="round"/></svg></button>
       </section>
